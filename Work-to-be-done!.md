@@ -10,3 +10,4 @@
 > - Should critic provide individual feedback to each expert or just an overall feedback to everyone?
 3. **Debate:**
 > - Sequential Debate is going to be shit slow. Need to parallelize this.
+> - **METRICS TO BE MEASURED** Need to track through the rounds how this is improving. Also needs visualisation.
