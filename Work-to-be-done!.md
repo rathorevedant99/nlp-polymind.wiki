@@ -6,6 +6,7 @@
 > - Saved model currently use model_id as an identifier. Ideally if we were to change anything in the LoRA config or model name, the saved model shouldn't be used. Need to figure out a better identification.
 2. **Critic:**
 > - The prompt needs to be refined more.
+> - Line 45 critic.py: The identifier for expert should not be the index/counter i but the id of the expert class object. Logging is disturbed.
 > - Should critic provide individual feedback to each expert or just an overall feedback to everyone?
 3. **Debate:**
 > - Sequential Debate is going to be shit slow. Need to parallelize this.
